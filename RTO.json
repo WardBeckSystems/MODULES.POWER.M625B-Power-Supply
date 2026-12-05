@@ -82,6 +82,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M625B.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/POWER/MODULES.POWER.M625B-Power-Supply/PINOUTS/M625B.pins.json"
  }
 }
