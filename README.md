@@ -16,6 +16,8 @@ Ward-Beck Systems M625B, 1978|11. Wiki page: [M625B on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [27 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Specifications
 
 From the technical data sheet: [1978 - M625B - P002 - 1-1.jpg](MANUALS/1978%20-%20M625B%20-%20P002%20-%201-1.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
