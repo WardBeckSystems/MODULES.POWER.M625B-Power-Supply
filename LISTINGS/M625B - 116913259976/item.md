@@ -9,4 +9,4 @@ _Ward Beck WBS M625B Power Supply With Original Manual_
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/116913259976
 
-![M625B - Power Supply - 116913259976 - 01.jpg](<M625B - Power Supply - 116913259976 - 01.jpg>)
+![M625B - Power Supply - 116913259976 - 01.jpg](<116913259976 - 01.jpg>)
